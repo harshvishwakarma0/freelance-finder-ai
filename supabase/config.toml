@@ -1,0 +1,43 @@
+# Supabase project configuration
+# Project ref: lxalliofbcngjirfvalm
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[inbucket]
+enabled = true
+port = 54324
+
+[functions.find-freelancers]
+verify_jwt = false
+
+[functions.generate-brief]
+verify_jwt = false
+
+[functions.generate-outreach]
+verify_jwt = false
+
+[functions.generate-interview]
+verify_jwt = false
+
+[functions.generate-negotiation]
+verify_jwt = false
+
+[functions.generate-contract]
+verify_jwt = false
+
+[functions.refresh-profile]
+verify_jwt = false
